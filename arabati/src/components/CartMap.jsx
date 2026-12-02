@@ -212,4 +212,4 @@ export function CartMap({ carts, city, selectedId }) {
       </span>
     </div>
   );
-}وز
+}
